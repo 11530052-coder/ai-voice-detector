@@ -14,7 +14,7 @@ st.write("上傳音訊，讓模型進行初步分類。")
 
 @st.cache_resource
 def load_model():
-    return joblib.load("voice_model.pkl")
+    return joblib.load("voice_model (1).pkl")
 
 model = load_model()
 
